@@ -36,10 +36,10 @@ try {
     // Настройки вашей почты
     $mail->Host       = 'mail.bianchiprof.com'; // SMTP сервера вашей почты
     $mail->Username   = 'task@bianchiprof.com'; // Логин на почте
-    $mail->Password   = 'ua9x5zm78t'; // Пароль на почте
+    $mail->Password   = '8QjAqkGGnj48'; // Пароль на почте
     $mail->SMTPSecure = 'ssl';
     $mail->Port       = 465;
-    $mail->setFrom('task@bianchiprof.com', 'Менеджер задач'); // Адрес самой почты и имя отправителя
+    $mail->setFrom('task@bianchiprof.com', 'Менеджер завдань'); // Адрес самой почты и имя отправителя
 
     // Получатель письма
     $mail->addAddress('harmash@bianchiprof.com');  
