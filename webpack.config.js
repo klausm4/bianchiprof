@@ -28,9 +28,10 @@ module.exports = {
     ]
   },
   // watch: true,
-  devtool: "source-map",
+  //devtool: "source-map",
+   devtool: false,
   plugins: [
-    // new CleanWebpackPlugin(),
+    new CleanWebpackPlugin(),
     new HtmlWebpackPlugin({
       template: path.resolve(__dirname, 'src/index.html'),
     }),
